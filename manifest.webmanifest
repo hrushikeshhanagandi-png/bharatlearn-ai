@@ -1,0 +1,9 @@
+{
+  "name": "BHARATLEARN AI",
+  "short_name": "BharatLearn",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f6fb",
+  "theme_color": "#101b35",
+  "description": "Multilingual AI learning companion"
+}
