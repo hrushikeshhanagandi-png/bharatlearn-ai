@@ -1,88 +1,140 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#101b35"><meta name="description" content="BHARATLEARN AI - multilingual learning companion">
-<link rel="manifest" href="/manifest.webmanifest">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#101a35">
+<meta name="description" content="BHARATLEARN AI - a learning companion for students across India.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
 <title>BHARATLEARN AI</title>
 <style>
-:root{--navy:#101b35;--navy2:#19294d;--gold:#e7b84b;--ink:#172033;--muted:#64748b;--bg:#f4f6fb;--card:#fff;--line:#e5eaf2;--green:#147d55}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
-header{background:linear-gradient(120deg,var(--navy),var(--navy2));color:white;padding:18px max(16px,calc((100% - 1100px)/2));position:sticky;top:0;z-index:5;box-shadow:0 4px 18px #0b173322}
-.brand{display:flex;align-items:center;gap:11px}.logo{width:42px;height:42px;border-radius:13px;background:var(--gold);color:var(--navy);display:grid;place-items:center;font-weight:900;font-size:20px}.brand h1{font-size:18px;line-height:1.1;margin:0}.brand small{color:#cbd5e1}
-.wrap{max-width:1100px;margin:auto;padding:20px 16px 60px}.hero{background:linear-gradient(120deg,#142447,#263f6d);color:white;border-radius:22px;padding:24px;margin-bottom:18px}.hero h2{font-size:clamp(24px,5vw,36px);margin:0 0 8px}.hero p{color:#d8e2f4;margin:0 0 15px}.pill{display:inline-block;border:1px solid #ffffff55;border-radius:30px;padding:5px 10px;font-size:12px;margin:3px 4px 0 0}
-.tabs{display:flex;gap:8px;overflow:auto;padding:4px 0 12px;margin-bottom:12px}.tab{white-space:nowrap;border:1px solid var(--line);background:white;border-radius:30px;padding:10px 14px;font-weight:650;color:var(--navy);cursor:pointer}.tab.active{background:var(--navy);color:white;border-color:var(--navy)}
-.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.card{background:var(--card);border:1px solid var(--line);border-radius:17px;padding:17px;box-shadow:0 5px 18px #15254a08}.card h3{margin:0 0 10px;font-size:18px}.wide{grid-column:1/-1}.muted{color:var(--muted);font-size:13px}.field{display:flex;flex-direction:column;gap:5px;margin:10px 0}.field label{font-weight:650;font-size:13px}.field input,.field select,.field textarea,select,input,textarea{font:inherit}input,select,textarea{width:100%;border:1px solid #cfd8e6;border-radius:11px;padding:11px;background:white;color:var(--ink)}textarea{min-height:100px;resize:vertical}
-button{border:0;border-radius:11px;padding:11px 15px;background:var(--navy);color:white;font-weight:700;cursor:pointer}button.secondary{background:#e9eef7;color:var(--navy)}button.gold{background:var(--gold);color:var(--navy)}button:disabled{opacity:.55;cursor:not-allowed}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}.answer{white-space:pre-wrap;background:#f6f8fc;border:1px solid var(--line);border-radius:12px;padding:14px;margin-top:12px;min-height:44px}.notice{background:#fff7df;border:1px solid #f3dfa3;border-radius:12px;padding:11px 13px;font-size:13px;color:#684d0a;margin:14px 0}.stat{font-size:26px;font-weight:800;color:var(--navy)}.subject{display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}.subject:last-child{border:0}.quizopt{display:block;width:100%;text-align:left;margin:8px 0;background:#eef2f8;color:var(--ink);border:1px solid #dce3ee}.quizopt.selected{border-color:#315ca8;background:#e3edff}.good{color:var(--green);font-weight:700}.bad{color:#b42318;font-weight:700}.hidden{display:none!important}footer{text-align:center;color:var(--muted);font-size:12px;padding:20px}
-@media(max-width:680px){.grid{grid-template-columns:1fr}.hero{padding:20px}.wide{grid-column:auto}.wrap{padding-top:14px}}
+:root{--navy:#101a35;--navy2:#203761;--gold:#e6b957;--ink:#17213a;--muted:#68738a;--bg:#f3f5fa;--line:#e3e8f1;--white:#fff;--green:#17834d;--red:#b43c3c;--shadow:0 8px 24px #17213a0d}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}button,input,select,textarea{font:inherit}button{cursor:pointer}
+.app{max-width:820px;margin:auto;min-height:100vh;background:var(--bg);padding-bottom:88px}
+.top{background:linear-gradient(135deg,var(--navy),#294879);color:#fff;padding:22px 18px 28px;border-radius:0 0 27px 27px}
+.brand{display:flex;align-items:center;gap:11px}.logo{width:46px;height:46px;border-radius:15px;background:var(--gold);color:var(--navy);display:grid;place-items:center;font-weight:950;font-size:25px;box-shadow:0 5px 16px #0002}.brand b{font-size:18px;letter-spacing:.6px}.brand small{display:block;color:#d0d9e9;font-size:11px;margin-top:2px}
+.top h1{font-size:27px;line-height:1.16;margin:24px 0 8px}.top p{margin:0;color:#dce4f1;font-size:14px}.topline{display:flex;justify-content:space-between;align-items:center;gap:10px}.top-actions button{border:1px solid #ffffff40;background:#ffffff16;color:#fff;border-radius:11px;padding:8px 10px}
+.wrap{padding:17px}.page{animation:fade .18s ease}@keyframes fade{from{opacity:.5;transform:translateY(3px)}to{opacity:1;transform:none}}
+.section-title{font-size:17px;font-weight:850;margin:20px 0 11px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
+.tile,.panel,.subject{background:var(--white);border:1px solid var(--line);border-radius:17px;padding:15px;box-shadow:var(--shadow)}.tile{min-height:116px;text-align:left;color:var(--ink)}.tile:active,.btn:active{transform:scale(.99)}.tile .emoji{font-size:26px}.tile b{display:block;margin:8px 0 3px}.tile small,.muted,.small{color:var(--muted);font-size:12px}
+.panel{margin-bottom:13px}.field{width:100%;border:1px solid #d9dfeb;border-radius:12px;padding:12px;background:#fff;color:var(--ink);margin:6px 0 12px;outline:none}.field:focus{border-color:#526fa7;box-shadow:0 0 0 3px #526fa71a}
+.btn{border:0;border-radius:12px;background:var(--navy);color:#fff;padding:12px 15px;font-weight:750}.btn.gold{background:var(--gold);color:var(--navy)}.btn.light{background:#edf1f8;color:var(--navy)}.btn.danger{background:#fff0f0;color:var(--red)}.btn.full{width:100%}.btn:disabled{opacity:.5;cursor:not-allowed}
+.row{display:flex;gap:9px;align-items:center}.row>*{min-width:0}.row .field{margin:0}.answer{white-space:pre-wrap;line-height:1.6;background:#f0f4fb;border-radius:12px;padding:13px;margin-top:12px;font-size:14px}
+.tabs{position:fixed;bottom:0;left:0;right:0;max-width:820px;margin:auto;background:#fff;border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(5,1fr);padding:7px 3px calc(7px + env(safe-area-inset-bottom));z-index:5}.tab{border:0;background:transparent;color:#68738a;font-size:10px;padding:5px 1px}.tab span{display:block;font-size:19px;margin-bottom:2px}.tab.active{color:var(--navy);font-weight:850}.hidden{display:none!important}
+.subject{display:flex;align-items:center;gap:12px;margin-bottom:9px}.subject .emoji{font-size:24px}.subject button{margin-left:auto;white-space:nowrap}
+.pill{display:inline-block;background:#fff1cf;color:#76520c;padding:5px 9px;border-radius:30px;font-size:11px;font-weight:800}.option{display:block;border:1px solid var(--line);padding:11px;border-radius:11px;margin:8px 0;text-align:left;background:#fff;width:100%}.option.selected{border-color:#294c88;background:#edf3ff}.stat{font-size:25px;font-weight:900;color:var(--navy)}
+.notice{background:#fff7e4;border:1px solid #f0dfb7;border-radius:12px;padding:12px;color:#70541c;font-size:12px;line-height:1.5}.success{background:#eaf7ef;border:1px solid #c9e8d3;border-radius:12px;padding:11px;color:#17633b;font-size:13px}.small{font-size:12px;color:var(--muted)}h2{font-size:20px;margin:5px 0 8px}h3{font-size:17px}.empty{text-align:center;padding:25px 12px;color:var(--muted)}
+.progress{height:9px;background:#e9edf4;border-radius:20px;overflow:hidden}.progress>span{display:block;height:100%;background:linear-gradient(90deg,#d8a83e,#f0cf7d);width:0}
+@media(min-width:620px){.grid{grid-template-columns:repeat(3,1fr)}.top{padding:28px 28px 34px}.wrap{padding:22px}}
 </style>
 </head>
 <body>
-<header><div class="brand"><div class="logo">B</div><div><h1>BHARATLEARN AI</h1><small>Your AI Teacher. Your Language. Your Future.</small></div></div></header>
+<div class="app">
+<header class="top">
+  <div class="topline">
+    <div class="brand"><div class="logo">B</div><div><b>BHARATLEARN AI</b><small>Your AI Teacher. Your Language. Your Future.</small></div></div>
+    <div class="top-actions"><button id="installBtn" class="hidden" onclick="installApp()">＋ Install</button></div>
+  </div>
+  <h1>Learn anything.<br>One step at a time.</h1>
+  <p>A friendly learning companion for students across India.</p>
+</header>
 <main class="wrap">
-<section class="hero"><span class="pill">🇮🇳 Made for learners in India</span><span class="pill">Web + installable app</span><h2>Learn anything. In your language.</h2><p>Ask questions, practise quizzes, prepare for exams and build a study plan with your AI learning companion.</p><div class="actions"><button class="gold" onclick="showTab('teacher')">Ask AI Teacher</button><button class="secondary" onclick="showTab('quiz')">Start a quiz</button></div></section>
-<div class="grid">
-<section class="card"><h3>👋 Student profile</h3>
-<div class="field"><label for="studentName">Your name or nickname</label><input id="studentName" placeholder="e.g. Anu"></div>
-<div class="field"><label for="grade">Learning level / class</label><select id="grade"><option>Primary (Classes 1–5)</option><option selected>Middle (Classes 6–8)</option><option>Secondary (Classes 9–10)</option><option>Senior Secondary (Classes 11–12)</option><option>College</option><option>Competitive exams</option><option>Lifelong learner</option></select></div>
-<div class="field"><label for="language">Preferred explanation language</label><select id="language"></select></div>
-<button onclick="saveProfile()">Save on this device</button><p class="muted">Prototype profile is stored only in this browser on this device.</p></section>
-<section class="card"><h3>📈 My learning</h3><div class="stat" id="quizCount">0</div><div class="muted">Quizzes completed on this device</div><hr style="border:0;border-top:1px solid var(--line);margin:14px 0"><div class="stat" id="bestScore">—</div><div class="muted">Best quiz score</div><p class="muted" id="welcome">Save a profile to personalise your learning.</p></section>
-</div>
-<nav class="tabs" aria-label="Learning sections">
-<button class="tab active" data-tab="teacher" onclick="showTab('teacher')">🤖 AI Teacher</button>
-<button class="tab" data-tab="subjects" onclick="showTab('subjects')">📚 Subjects</button>
-<button class="tab" data-tab="quiz" onclick="showTab('quiz')">📝 Quiz</button>
-<button class="tab" data-tab="planner" onclick="showTab('planner')">📅 Study plan</button>
-<button class="tab" data-tab="notes" onclick="showTab('notes')">📖 Notes</button>
-</nav>
-<section id="teacher" class="card panel"><h3>🤖 Ask your AI Teacher</h3><p class="muted">Ask for an explanation, example, summary or step-by-step solution.</p>
-<div class="field"><label for="question">Your question</label><textarea id="question" placeholder="Example: Explain photosynthesis in simple Kannada."></textarea></div>
-<div class="actions"><button id="askBtn" onclick="askTeacher()">Explain my question</button><button class="secondary" onclick="startVoice()">🎙️ Speak</button><button class="secondary" onclick="stopVoice()">Stop voice</button></div><div class="muted" id="voiceStatus">Voice input depends on browser and language support.</div><div id="teacherAnswer" class="answer" aria-live="polite">Your explanation will appear here.</div><div class="actions"><button class="secondary" onclick="speakAnswer()">🔊 Read answer aloud</button><button class="secondary" onclick="stopSpeaking()">Stop reading</button></div></section>
-<section id="subjects" class="card panel hidden"><h3>📚 Explore subjects</h3><p class="muted">Choose a subject to prepare a question for your AI Teacher.</p><div id="subjectList"></div></section>
-<section id="quiz" class="card panel hidden"><h3>📝 Practice quiz</h3><div class="field"><label for="quizSubject">Subject</label><select id="quizSubject"><option>Mathematics</option><option>Science</option><option>English</option><option>Social Studies</option><option>Computer Science</option><option>General Knowledge</option></select></div><div class="field"><label for="quizLevel">Level</label><select id="quizLevel"><option>Easy</option><option selected>Medium</option><option>Hard</option></select></div><button onclick="makeQuiz()">Create practice quiz</button><div id="quizArea" class="answer">Create a short practice quiz to begin.</div></section>
-<section id="planner" class="card panel hidden"><h3>📅 My study planner</h3><div class="field"><label for="planGoal">What do you want to study?</label><input id="planGoal" placeholder="e.g. Algebra and Biology"></div><div class="field"><label for="planMinutes">Daily study time</label><select id="planMinutes"><option value="30">30 minutes</option><option value="60" selected>1 hour</option><option value="90">1.5 hours</option><option value="120">2 hours</option></select></div><button onclick="createPlan()">Create my study plan</button><div id="planOutput" class="answer">Your study plan will appear here.</div></section>
-<section id="notes" class="card panel hidden"><h3>📖 My study notes</h3><div class="field"><label for="noteTitle">Note title</label><input id="noteTitle" placeholder="Chapter or topic"></div><div class="field"><label for="noteText">Your notes</label><textarea id="noteText" placeholder="Write your notes here..."></textarea></div><div class="actions"><button onclick="saveNote()">Save note</button><button class="secondary" onclick="exportNotes()">Export notes</button></div><div id="notesList" class="answer">Your saved notes will appear here.</div></section>
-<div class="card wide"><h3>🔐 Privacy & learning safety</h3><p class="muted">This is an educational prototype. Do not enter passwords, addresses, school IDs or sensitive personal details. AI can make mistakes; check important answers with a teacher and trusted textbooks. For younger students, get appropriate parent/guardian and school permission before collecting or storing any data.</p></div>
-</div>
-<div class="notice">Prototype note: quizzes and notes work locally. Live AI requires a server-side Gemini API key. The key must never be placed in this webpage. AI availability, supported languages, quotas and free plans can change.</div>
-<footer>BHARATLEARN AI · Learning prototype · Version 2.0</footer>
+<section id="home" class="page">
+  <div class="panel"><div class="row" style="justify-content:space-between"><div><span class="pill">WELCOME LEARNER</span><h2 id="welcomeTitle" style="margin-top:9px">What would you like to learn?</h2><div class="small">Choose a subject or ask the AI Teacher.</div></div><div style="font-size:36px">🎓</div></div></div>
+  <div class="grid">
+    <button class="tile" onclick="showPage('teacher')"><span class="emoji">🤖</span><b>AI Teacher</b><small>Ask a learning question</small></button>
+    <button class="tile" onclick="showPage('quiz')"><span class="emoji">📝</span><b>Practice Quiz</b><small>Test your knowledge</small></button>
+    <button class="tile" onclick="showPage('notes')"><span class="emoji">📚</span><b>Study Notes</b><small>Save revision notes</small></button>
+    <button class="tile" onclick="showPage('planner')"><span class="emoji">📅</span><b>Study Planner</b><small>Plan your learning day</small></button>
+    <button class="tile" onclick="showPage('subjects')"><span class="emoji">📘</span><b>All Subjects</b><small>Explore learning topics</small></button>
+    <button class="tile" onclick="showPage('profile')"><span class="emoji">👤</span><b>My Profile</b><small>Personalise your app</small></button>
+  </div>
+  <div class="section-title">Explore subjects</div><div id="homeSubjects"></div>
+  <div class="notice">Offline-ready learning tools are included. The teacher's built-in answers are sample explanations. Connect a secure AI backend to enable live AI answers.</div>
+</section>
+
+<section id="teacher" class="page hidden">
+  <h2>🤖 AI Personal Teacher</h2><p class="muted">Ask a question, type it or use your phone's microphone.</p>
+  <label for="lang">Preferred language</label><select id="lang" class="field"></select>
+  <label for="level">Learning level</label><select id="level" class="field"><option>Primary school</option><option>Middle school</option><option>High school</option><option>PUC / Senior secondary</option><option>College</option><option>Competitive exams</option><option>General learner</option></select>
+  <label for="question">Your question</label><textarea id="question" class="field" rows="4" placeholder="Example: Explain photosynthesis in simple words."></textarea>
+  <div class="row"><button class="btn full" onclick="askTeacher()">Explain my question</button><button class="btn light" onclick="startVoice()" title="Voice input">🎙️</button><button class="btn light" onclick="stopSpeaking()" title="Stop voice">⏹</button></div>
+  <div id="teacherAnswer"></div>
+  <p class="small">Language selection is saved as a preference. Automatic translation requires a translation service connection.</p>
+</section>
+
+<section id="subjects" class="page hidden"><h2>📘 Subjects</h2><p class="muted">Choose a subject to start learning.</p><div id="subjectList"></div></section>
+
+<section id="quiz" class="page hidden"><h2>📝 Practice Quiz</h2><p class="muted">Answer questions and learn from the explanations.</p><div class="panel"><div id="quizArea"></div></div></section>
+
+<section id="notes" class="page hidden"><h2>📚 Smart Study Notes</h2><p class="muted">Create and save revision notes on this device.</p>
+  <label for="noteTitle">Topic title</label><input id="noteTitle" class="field" placeholder="e.g. Photosynthesis">
+  <label for="noteBody">Your notes</label><textarea id="noteBody" class="field" rows="5" placeholder="Write key points here..."></textarea>
+  <button class="btn full" onclick="saveNote()">Save notes</button><div class="row" style="justify-content:space-between;margin-top:18px"><b>Saved notes</b><button class="btn light" onclick="exportNotes()">Export notes</button></div><div id="savedNotes"></div>
+</section>
+
+<section id="planner" class="page hidden"><h2>📅 Study Planner</h2><p class="muted">Set a daily learning goal and track your progress.</p>
+  <div class="panel"><label for="goal">Today's study goal</label><input id="goal" class="field" placeholder="e.g. Revise algebra for 30 minutes"><button class="btn full" onclick="saveGoal()">Save study goal</button><div id="goalDisplay" style="margin-top:12px"></div></div>
+  <div class="panel"><div class="small">Learning progress on this device</div><div class="row" style="justify-content:space-between"><div><div class="stat" id="quizStat">0</div><div class="small">Correct quiz answers</div></div><div><div class="stat" id="notesStat">0</div><div class="small">Notes saved</div></div></div><div class="section-title">Quiz practice</div><div class="progress"><span id="quizProgress"></span></div></div>
+</section>
+
+<section id="profile" class="page hidden"><h2>👤 Learner Profile</h2><div class="panel">
+  <label for="studentName">Your name (optional)</label><input id="studentName" class="field" placeholder="Enter your name">
+  <label for="profileLang">Preferred language</label><select id="profileLang" class="field"></select>
+  <label for="profileLevel">Learning level</label><select id="profileLevel" class="field"><option>Primary school</option><option>Middle school</option><option>High school</option><option>PUC / Senior secondary</option><option>College</option><option>Competitive exams</option><option>General learner</option></select>
+  <button class="btn full" onclick="saveProfile()">Save preferences</button><p class="small" id="profileMsg"></p>
+</div><div class="notice">Privacy: Notes and preferences are stored in this browser on this phone. Avoid entering sensitive personal information. Clearing browser data may erase saved information.</div><p class="small">BHARATLEARN AI • Version 2.0 prototype</p></section>
 </main>
+<nav class="tabs" aria-label="Main navigation">
+  <button class="tab active" data-page="home" onclick="showPage('home')"><span>🏠</span>Home</button>
+  <button class="tab" data-page="subjects" onclick="showPage('subjects')"><span>📘</span>Subjects</button>
+  <button class="tab" data-page="teacher" onclick="showPage('teacher')"><span>🤖</span>Teacher</button>
+  <button class="tab" data-page="quiz" onclick="showPage('quiz')"><span>📝</span>Quiz</button>
+  <button class="tab" data-page="profile" onclick="showPage('profile')"><span>👤</span>Profile</button>
+</nav>
+</div>
 <script>
-const LANGS=["English","हिन्दी (Hindi)","ಕನ್ನಡ (Kannada)","தமிழ் (Tamil)","తెలుగు (Telugu)","മലയാളം (Malayalam)","मराठी (Marathi)","বাংলা (Bengali)","ગુજરાતી (Gujarati)","ਪੰਜਾਬੀ (Punjabi)","ଓଡ଼ିଆ (Odia)","অসমীয়া (Assamese)","اردو (Urdu)","कोंकणी (Konkani)","संस्कृतम् (Sanskrit)","मैथिली (Maithili)","संथाली (Santali)","डोगरी (Dogri)","कश्मीरी (Kashmiri)","मणिपुरी (Manipuri)","बोडो (Bodo)"];
-const SUBJECTS=["Mathematics","Science","English","Social Studies","History","Geography","Computer Science","Physics","Chemistry","Biology","Economics","General Knowledge"];
+'use strict';
+const languages=['English','हिन्दी (Hindi)','ಕನ್ನಡ (Kannada)','தமிழ் (Tamil)','తెలుగు (Telugu)','മലയാളം (Malayalam)','मराठी (Marathi)','বাংলা (Bengali)','ગુજરાતી (Gujarati)','ਪੰਜਾਬੀ (Punjabi)','ଓଡ଼ିଆ (Odia)','অসমীয়া (Assamese)','اردو (Urdu)','कोंकणी (Konkani)','मैथिली (Maithili)','संस्कृतम् (Sanskrit)'];
+const languageCodes={'English':'en-IN','हिन्दी (Hindi)':'hi-IN','ಕನ್ನಡ (Kannada)':'kn-IN','தமிழ் (Tamil)':'ta-IN','తెలుగు (Telugu)':'te-IN','മലയാളം (Malayalam)':'ml-IN','मराठी (Marathi)':'mr-IN','বাংলা (Bengali)':'bn-IN','ગુજરાતી (Gujarati)':'gu-IN','ਪੰਜਾਬੀ (Punjabi)':'pa-IN','ଓଡ଼ିଆ (Odia)':'or-IN','অসমীয়া (Assamese)':'as-IN','اردو (Urdu)':'ur-IN','कोंकणी (Konkani)':'kok-IN','मैथिली (Maithili)':'mai-IN','संस्कृतम् (Sanskrit)':'sa-IN'};
+const subjects=[['➗','Mathematics','Numbers, algebra, geometry'],['🔬','Science','Physics, chemistry, biology'],['🌍','Social Studies','History, geography, civics'],['📖','English','Grammar, reading, writing'],['💻','Computer Science','Digital skills and coding'],['🗣️','Languages','Vocabulary and communication'],['🧪','Chemistry','Matter, reactions and elements'],['⚡','Physics','Energy, motion and forces'],['🌱','Biology','Living things and ecosystems']];
 const $=id=>document.getElementById(id);
-$("language").innerHTML=LANGS.map(x=>`<option>${x}</option>`).join("");
-$("subjectList").innerHTML=SUBJECTS.map(s=>`<div class="subject"><span>${s}</span><button class="secondary" onclick="askSubject('${s}')">Learn</button></div>`).join("");
-let quizData=[],selected={},currentScore=0;
-function showTab(name){document.querySelectorAll(".panel").forEach(p=>p.classList.add("hidden"));$(name).classList.remove("hidden");document.querySelectorAll(".tab").forEach(b=>b.classList.toggle("active",b.dataset.tab===name))}
-function profile(){return JSON.parse(localStorage.getItem("bl_profile")||"{}")}
-function saveProfile(){const p={name:$("studentName").value.trim(),grade:$("grade").value,language:$("language").value};localStorage.setItem("bl_profile",JSON.stringify(p));updateStats();alert("Profile saved on this device.");}
-function updateStats(){const p=profile();$("welcome").textContent=p.name?`Welcome, ${p.name}! Learning level: ${p.grade}.`:"Save a profile to personalise your learning.";let stats=JSON.parse(localStorage.getItem("bl_stats")||'{"count":0,"best":null}');$("quizCount").textContent=stats.count;$("bestScore").textContent=stats.best===null?"—":stats.best+"%";if(p.name)$("studentName").value=p.name;if(p.grade)$("grade").value=p.grade;if(p.language)$("language").value=p.language}
-function askSubject(s){$("question").value=`Teach me ${s} at my level with a simple explanation and one example.`;showTab("teacher")}
-async function askTeacher(){let q=$("question").value.trim();if(!q){$("teacherAnswer").textContent="Please type or speak a question first.";return}const p=profile();const btn=$("askBtn");btn.disabled=true;btn.textContent="Thinking…";$("teacherAnswer").textContent="Preparing your explanation…";try{const r=await fetch("/api/teacher",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({question:q,level:p.grade||$("grade").value,language:p.language||$("language").value})});const d=await r.json();if(!r.ok)throw new Error(d.error||"AI service unavailable");$("teacherAnswer").textContent=d.answer||"No answer returned."}catch(e){$("teacherAnswer").textContent="Live AI is not connected or the server returned an error.\n\n"+e.message+"\n\nYou can still use the quiz, notes and planner. Follow README.md to configure the secure AI backend."}finally{btn.disabled=false;btn.textContent="Explain my question"}}
-let recognition;
-function startVoice(){const SR=window.SpeechRecognition||window.webkitSpeechRecognition;if(!SR){$("voiceStatus").textContent="Speech recognition is not supported in this browser. Try Chrome or type your question.";return}recognition=new SR();recognition.lang=voiceLocale($("language").value);recognition.interimResults=false;recognition.onstart=()=>$("voiceStatus").textContent="Listening… speak now.";recognition.onresult=e=>$("question").value=e.results[0][0].transcript;recognition.onerror=e=>$("voiceStatus").textContent="Voice input error: "+e.error;recognition.onend=()=>$("voiceStatus").textContent="Voice input finished.";recognition.start()}
-function voiceLocale(l){if(l.includes("Hindi"))return"hi-IN";if(l.includes("Kannada"))return"kn-IN";if(l.includes("Tamil"))return"ta-IN";if(l.includes("Telugu"))return"te-IN";if(l.includes("Malayalam"))return"ml-IN";if(l.includes("Marathi"))return"mr-IN";if(l.includes("Bengali"))return"bn-IN";if(l.includes("Gujarati"))return"gu-IN";if(l.includes("Punjabi"))return"pa-IN";if(l.includes("Urdu"))return"ur-IN";return"en-IN"}
-function stopVoice(){if(recognition)recognition.stop()}
-function speakAnswer(){if(!("speechSynthesis"in window))return alert("Text-to-speech is not supported in this browser.");let u=new SpeechSynthesisUtterance($("teacherAnswer").textContent);u.lang=voiceLocale($("language").value);speechSynthesis.speak(u)}
-function stopSpeaking(){if("speechSynthesis"in window)speechSynthesis.cancel()}
-function makeQuiz(){const s=$("quizSubject").value,l=$("quizLevel").value;const bank={
-"Mathematics":[["What is 8 × 7?",["54","56","64","48"],1,"8 groups of 7 make 56."],["What is half of 90?",["35","40","45","50"],2,"90 ÷ 2 = 45."],["Which is a prime number?",["9","15","17","21"],2,"17 has exactly two factors: 1 and 17."]],
-"Science":[["Which gas do plants absorb for photosynthesis?",["Oxygen","Carbon dioxide","Nitrogen","Hydrogen"],1,"Plants use carbon dioxide, water and light to make food."],["What is the boiling point of water at sea level?",["50°C","75°C","100°C","120°C"],2,"At standard atmospheric pressure, water boils at 100°C."],["Which organ pumps blood?",["Lungs","Brain","Heart","Kidney"],2,"The heart pumps blood around the body."]],
-"English":[["Which word is a noun?",["Quickly","Happiness","Blue","Run"],1,"Happiness is a noun naming a state."],["Choose the plural of 'child'.",["Childs","Childes","Children","Childrens"],2,"The plural of child is children."],["Which is a complete sentence?",["Because it rained","The dog barked.","Under the table","When we came"],1,"A complete sentence expresses a full thought."]],
-"Social Studies":[["Which is the largest continent?",["Africa","Asia","Europe","Australia"],1,"Asia is the largest continent by area."],["What is a democracy?",["Rule by one king","Rule by the people","Rule by the army","No government"],1,"In a democracy, people choose their representatives."],["The Earth rotates around its…",["Axis","Ocean","Moon","Cloud"],0,"Earth rotates on its axis, causing day and night."]]
-};let pool=bank[s]||bank["Science"];quizData=pool.map(x=>({q:x[0],opts:x[1],a:x[2],why:x[3]}));if(l==="Hard")quizData.reverse();selected={};renderQuiz()}
-function renderQuiz(){let box=$("quizArea");box.innerHTML=quizData.map((q,i)=>`<div style="margin-bottom:18px"><b>${i+1}. ${q.q}</b>${q.opts.map((o,j)=>`<button class="quizopt ${selected[i]===j?'selected':''}" onclick="selectAnswer(${i},${j})">${String.fromCharCode(65+j)}. ${o}</button>`).join("")}<div class="muted" id="why${i}"></div></div>`).join("")+`<button onclick="submitQuiz()">Submit answers</button><div id="quizResult"></div>`}
-function selectAnswer(i,j){selected[i]=j;renderQuiz()}
-function submitQuiz(){let score=0;quizData.forEach((q,i)=>{if(selected[i]===q.a)score++;$("why"+i).innerHTML=`<span class="${selected[i]===q.a?'good':'bad'}">${selected[i]===q.a?'Correct':'Not quite'}</span> — ${q.why}`});let pct=Math.round(score/quizData.length*100);let st=JSON.parse(localStorage.getItem("bl_stats")||'{"count":0,"best":null}');st.count++;st.best=st.best===null?pct:Math.max(st.best,pct);localStorage.setItem("bl_stats",JSON.stringify(st));updateStats();$("quizResult").innerHTML=`<h3>Your score: ${score}/${quizData.length} (${pct}%)</h3>`}
-function createPlan(){let goal=$("planGoal").value.trim()||"My selected subjects";let m=Number($("planMinutes").value);let blocks=m>=90?3:2;let each=Math.floor(m/blocks);let lines=[`Study goal: ${goal}`,`Daily time: ${m} minutes`,"","Suggested daily routine:"];for(let i=1;i<=blocks;i++)lines.push(`${i}. ${i===1?"Learn a concept":i===2?"Practise questions":"Review mistakes"} — ${each} minutes`);lines.push("","Tip: Take short breaks and review what you learned at the end.");$("planOutput").textContent=lines.join("\n")}
-function saveNote(){let t=$("noteTitle").value.trim(),n=$("noteText").value.trim();if(!t||!n)return alert("Add a title and note first.");let notes=JSON.parse(localStorage.getItem("bl_notes")||"[]");notes.unshift({t,n,date:new Date().toLocaleDateString()});localStorage.setItem("bl_notes",JSON.stringify(notes));$("noteTitle").value="";$("noteText").value="";renderNotes()}
-function renderNotes(){let notes=JSON.parse(localStorage.getItem("bl_notes")||"[]");$("notesList").innerHTML=notes.length?notes.map((x,i)=>`<div style="padding:8px 0;border-bottom:1px solid var(--line)"><b>${escapeHTML(x.t)}</b> <span class="muted">${x.date}</span><p>${escapeHTML(x.n)}</p><button class="secondary" onclick="deleteNote(${i})">Delete</button></div>`).join(""):"No saved notes yet."}
-function deleteNote(i){let n=JSON.parse(localStorage.getItem("bl_notes")||"[]");n.splice(i,1);localStorage.setItem("bl_notes",JSON.stringify(n));renderNotes()}
-function exportNotes(){let n=JSON.parse(localStorage.getItem("bl_notes")||"[]");let blob=new Blob([n.map(x=>x.t+"\n"+x.n).join("\n\n---\n\n")],{type:"text/plain"});let a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="bharatlearn-notes.txt";a.click();URL.revokeObjectURL(a.href)}
-function escapeHTML(s){return s.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
-updateStats();renderNotes();
-if("serviceWorker"in navigator && location.protocol.startsWith("http"))window.addEventListener("load",()=>navigator.serviceWorker.register("/sw.js").catch(()=>{}));
+function safeRead(key,fallback){try{return JSON.parse(localStorage.getItem(key)??JSON.stringify(fallback))}catch{return fallback}}
+function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function fillLanguages(){['lang','profileLang'].forEach(id=>$(id).innerHTML=languages.map(x=>`<option value="${escapeHtml(x)}">${escapeHtml(x)}</option>`).join(''))}
+function showPage(id){document.querySelectorAll('.page').forEach(p=>p.classList.add('hidden'));$(id).classList.remove('hidden');document.querySelectorAll('.tab').forEach(t=>t.classList.toggle('active',t.dataset.page===id));if(id==='notes')renderNotes();if(id==='planner')renderStats();window.scrollTo({top:0,behavior:'smooth'})}
+function subjectMarkup(){return subjects.map(s=>`<div class="subject"><span class="emoji">${s[0]}</span><div><b>${s[1]}</b><div class="small">${s[2]}</div></div><button class="btn light" onclick="subjectInfo('${s[1]}')">Learn</button></div>`).join('')}
+function subjectInfo(name){showPage('teacher');$('question').value=`Teach me ${name} in simple steps with an example and 3 practice questions.`}
+function answerTemplate(q,level){let t=q.toLowerCase();if(t.includes('photosynthesis'))return 'Photosynthesis is the process by which green plants make their own food. They use sunlight, water and carbon dioxide to make glucose (food) and release oxygen.\\n\\nRemember: sunlight + water + carbon dioxide → glucose + oxygen.';if(t.includes('fraction'))return 'A fraction represents a part of a whole. In 3/4, the top number (3) is the numerator and the bottom number (4) is the denominator. Imagine a pizza cut into 4 equal slices: 3/4 means 3 slices.';if(t.includes('gravity'))return 'Gravity is a force of attraction between objects. Earth’s gravity pulls objects toward its centre, which is why a dropped ball falls to the ground.';if(t.includes('water cycle'))return 'The water cycle is the continuous movement of water: (1) Evaporation – the Sun heats water. (2) Condensation – water vapour cools and forms clouds. (3) Precipitation – water falls as rain, snow or hail. (4) Collection – water gathers in rivers, lakes and oceans.';return `Let's break this topic into small steps for ${level.toLowerCase()}.\\n\\n1. Identify the main idea in your question.\\n2. Learn the important definition or rule.\\n3. Study a simple real-life example.\\n4. Explain the idea in your own words.\\n\\nFor a precise lesson, include your class, textbook chapter or a short passage from your study material.`}
+async function askTeacher(){let q=$('question').value.trim();if(!q){$('teacherAnswer').innerHTML='<div class="answer">Please type a question first.</div>';return}let lang=$('lang').value,level=$('level').value;$('teacherAnswer').innerHTML='<div class="answer">Preparing your learning explanation…</div>';
+// Live AI must be connected through your own server. Never put a private API key in this browser file.
+try{const response=await fetch('/api/ask',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({question:q,language:lang,level})});if(response.ok){const data=await response.json();const answer=String(data.answer||'');if(answer){$('teacherAnswer').innerHTML=`<div class="answer"><b>📘 AI Teacher</b><br><br>${escapeHtml(answer)}</div><button class="btn light" style="margin-top:9px" onclick="speakAnswer()">🔊 Read aloud</button>`;window.lastTeacherAnswer=answer;return}}}catch(e){}
+const answer=answerTemplate(q,level);window.lastTeacherAnswer=answer;$('teacherAnswer').innerHTML=`<div class="answer"><b>📘 Sample learning explanation</b><br><br>${escapeHtml(answer)}<br><br><span class="small">This is a built-in demo explanation, not a live AI response. Live AI requires a secure server connection.</span></div><button class="btn light" style="margin-top:9px" onclick="speakAnswer()">🔊 Read aloud</button>`}
+function startVoice(){const SR=window.SpeechRecognition||window.webkitSpeechRecognition;if(!SR){$('teacherAnswer').innerHTML='<div class="answer">Voice input is not supported in this browser. Try Chrome on Android.</div>';return}const r=new SR();r.lang=languageCodes[$('lang').value]||'en-IN';r.interimResults=false;r.onresult=e=>{$('question').value=e.results[0][0].transcript};r.onerror=()=>{$('teacherAnswer').innerHTML='<div class="answer">Could not hear clearly. Please try again or type your question.</div>'};r.start()}
+function speakAnswer(){if(!window.speechSynthesis||!window.lastTeacherAnswer)return;stopSpeaking();let u=new SpeechSynthesisUtterance(window.lastTeacherAnswer);u.lang=languageCodes[$('lang').value]||'en-IN';speechSynthesis.speak(u)}
+function stopSpeaking(){if(window.speechSynthesis)speechSynthesis.cancel()}
+const quiz=[{q:'Which part of a plant mainly absorbs sunlight?',a:['Root','Leaf','Flower','Seed'],c:1,e:'Leaves contain chlorophyll, which absorbs light for photosynthesis.'},{q:'What is 7 × 8?',a:['54','56','64','48'],c:1,e:'7 multiplied by 8 equals 56.'},{q:'Which planet is known as the Red Planet?',a:['Venus','Jupiter','Mars','Saturn'],c:2,e:'Mars looks reddish because of iron oxide on its surface.'},{q:'How many sides does a hexagon have?',a:['5','6','7','8'],c:1,e:'A hexagon is a polygon with six sides.'},{q:'What is the chemical formula for water?',a:['CO₂','O₂','H₂O','NaCl'],c:2,e:'A water molecule contains two hydrogen atoms and one oxygen atom.'},{q:'Which is the largest ocean on Earth?',a:['Atlantic','Indian','Arctic','Pacific'],c:3,e:'The Pacific Ocean is the largest ocean on Earth.'}];
+let qi=0,score=0,answered=false;
+function renderQuiz(){let q=quiz[qi];$('quizArea').innerHTML=`<div class="small">Question ${qi+1} of ${quiz.length}</div><div class="progress" style="margin:9px 0 16px"><span style="width:${qi/quiz.length*100}%"></span></div><h3>${q.q}</h3>${q.a.map((a,i)=>`<button class="option" onclick="chooseAnswer(${i})">${String.fromCharCode(65+i)}. ${a}</button>`).join('')}<div id="quizFeedback"></div>`;answered=false}
+function chooseAnswer(i){if(answered)return;answered=true;let q=quiz[qi],ok=i===q.c;if(ok){score++;localStorage.setItem('bl_correct',String(Number(localStorage.getItem('bl_correct')||0)+1))}$('quizFeedback').innerHTML=`<div class="answer"><b>${ok?'Correct! 🎉':'Good try — keep learning!'}</b><br>${q.e}<br><br><button class="btn" onclick="nextQuestion()">${qi===quiz.length-1?'Finish quiz':'Next question'}</button></div>`;document.querySelectorAll('.option').forEach((b,j)=>{if(j===q.c)b.classList.add('selected')})}
+function nextQuestion(){if(qi<quiz.length-1){qi++;renderQuiz()}else{$('quizArea').innerHTML=`<h3>Quiz complete!</h3><div class="stat">${score} / ${quiz.length}</div><p>You answered ${score} correctly. Review the explanations and try again.</p><button class="btn full" onclick="restartQuiz()">Try again</button>`;renderStats()}}
+function restartQuiz(){qi=0;score=0;renderQuiz()}
+function getNotes(){return safeRead('bl_notes',[])}
+function saveNote(){let title=$('noteTitle').value.trim(),body=$('noteBody').value.trim();if(!title||!body){alert('Please add a title and your notes.');return}let notes=getNotes();notes.unshift({title,body,date:new Date().toLocaleDateString()});localStorage.setItem('bl_notes',JSON.stringify(notes));$('noteTitle').value='';$('noteBody').value='';renderNotes();renderStats()}
+function renderNotes(){let n=getNotes();$('savedNotes').innerHTML=n.length?n.map((x,i)=>`<div class="panel"><b>${escapeHtml(x.title)}</b><div class="small">${escapeHtml(x.date||'')}</div><p style="white-space:pre-wrap;font-size:14px">${escapeHtml(x.body)}</p><button class="btn danger" onclick="deleteNote(${i})">Delete</button></div>`).join(''):'<div class="empty">No notes saved yet. Create your first revision note above.</div>'}
+function deleteNote(i){let n=getNotes();n.splice(i,1);localStorage.setItem('bl_notes',JSON.stringify(n));renderNotes();renderStats()}
+function exportNotes(){let blob=new Blob([JSON.stringify(getNotes(),null,2)],{type:'application/json'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='bharatlearn-study-notes.json';a.click();URL.revokeObjectURL(url)}
+function saveGoal(){let g=$('goal').value.trim();if(!g){alert('Enter a study goal first.');return}localStorage.setItem('bl_goal',g);renderGoal()}
+function renderGoal(){let g=localStorage.getItem('bl_goal');$('goalDisplay').innerHTML=g?`<div class="success"><b>Today's goal</b><br>${escapeHtml(g)}</div>`:'<div class="small">No goal saved yet.</div>';$('goal').value=g||''}
+function renderStats(){let correct=Number(localStorage.getItem('bl_correct')||0);$('quizStat').textContent=correct;$('notesStat').textContent=getNotes().length;$('quizProgress').style.width=Math.min(100,correct/30*100)+'%';renderGoal()}
+function saveProfile(){localStorage.setItem('bl_name',$('studentName').value.trim());localStorage.setItem('bl_lang',$('profileLang').value);localStorage.setItem('bl_level',$('profileLevel').value);$('lang').value=$('profileLang').value;$('level').value=$('profileLevel').value;$('profileMsg').textContent='Preferences saved on this phone.';updateWelcome()}
+function loadProfile(){$('studentName').value=localStorage.getItem('bl_name')||'';$('profileLang').value=localStorage.getItem('bl_lang')||'English';$('profileLevel').value=localStorage.getItem('bl_level')||'Primary school';$('lang').value=$('profileLang').value;$('level').value=$('profileLevel').value;updateWelcome()}
+function updateWelcome(){let n=localStorage.getItem('bl_name');$('welcomeTitle').textContent=n?`Welcome, ${n}! What will you learn today?`:'What would you like to learn?'}
+let deferredInstall=null;window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferredInstall=e;$('installBtn').classList.remove('hidden')});
+async function installApp(){if(!deferredInstall)return;deferredInstall.prompt();await deferredInstall.userChoice;deferredInstall=null;$('installBtn').classList.add('hidden')}
+fillLanguages();$('homeSubjects').innerHTML=subjectMarkup();$('subjectList').innerHTML=subjectMarkup();renderQuiz();loadProfile();renderStats();
+if('serviceWorker'in navigator && location.protocol.startsWith('http'))window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));
 </script>
-</body></html>
+</body>
+</html>

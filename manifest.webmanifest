@@ -1,22 +1,24 @@
-
 {
   "name": "BHARATLEARN AI",
-  "short_name": "BHARATLEARN",
+  "short_name": "BharatLearn",
+  "description": "Your AI Teacher. Your Language. Your Future.",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#f4f6fb",
-  "theme_color": "#101b35",
-  "description": "Multilingual AI learning platform",
+  "background_color": "#f3f5fa",
+  "theme_color": "#101a35",
+  "orientation": "portrait",
   "icons": [
     {
-      "src": "./icon-192.png",
+      "src": "icon-192.png",
       "sizes": "192x192",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any maskable"
     },
     {
-      "src": "./icon-512.png",
+      "src": "icon-512.png",
       "sizes": "512x512",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any maskable"
     }
   ]
 }
